@@ -86,12 +86,12 @@ Ese `npm` de apt suele ir por detrás de Node. Para este proyecto es preferible 
 
 ### Clonar el repositorio
 
-macOS y Linux. Sustituye `URL_HTTPS` por la dirección del repositorio (la que termina en `.git`):
+macOS y Linux:
 
 ```bash
 mkdir -p ~/Documents
 cd ~/Documents
-git clone URL_HTTPS vite-app
+git clone https://github.com/josue22almo/vite-app.git
 cd vite-app
 ```
 
@@ -99,7 +99,7 @@ Windows (PowerShell):
 
 ```powershell
 cd $env:USERPROFILE\Documents
-git clone URL_HTTPS vite-app
+git clone https://github.com/josue22almo/vite-app.git
 cd vite-app
 ```
 
